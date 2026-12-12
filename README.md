@@ -1,6 +1,6 @@
 # Robust Point Cloud Processing through Positional Embedding 
-### [Project Page](https://osiriszjq.github.io/RobustPPE) | [Paper](https://arxiv.org/pdf/2309.00339.pdf)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+### [Project Page](https://osiriszjq.github.io/RobustPPE) | [3DV 2024](https://doi.org/10.1109/3DV62453.2024.00131) | [arXiv](https://arxiv.org/pdf/2309.00339.pdf)
+[![Repository license: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](LICENSE)
 
 
 [Jianqiao Zheng](https://github.com/osiriszjq/),
@@ -55,12 +55,12 @@ The evaluation commands we use are in the `eval_cor_modelnet40c.sh`, `eval_cor_m
 
 ## Citation
 ```
-@misc{zheng2023robust,
-      title={Robust Point Cloud Processing through Positional Embedding}, 
-      author={Jianqiao Zheng and Xueqian Li and Sameera Ramasinghe and Simon Lucey},
-      year={2023},
-      eprint={2309.00339},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV}
+@inproceedings{zheng2024robust,
+  author={Zheng, Jianqiao and Li, Xueqian and Ramasinghe, Sameera and Lucey, Simon},
+  title={Robust Point Cloud Processing Through Positional Embedding},
+  booktitle={2024 International Conference on 3D Vision (3DV)},
+  pages={1403--1412},
+  year={2024},
+  doi={10.1109/3DV62453.2024.00131}
 }
 ```
